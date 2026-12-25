@@ -1,9 +1,6 @@
-
 target/
 build/
-
 .idea/
 *.iml
 out/
-
 .env
